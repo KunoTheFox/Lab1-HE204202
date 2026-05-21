@@ -1,0 +1,63 @@
+#root {
+  display: flex;
+  align-items: center;
+  background-color: rgb(255, 255, 255); 
+  margin: 0 auto; 
+  padding: 50px 80px; 
+  border-radius: 10px;
+  color: black;
+}
+
+h1{
+  color:black
+}
+h2{
+  color:black
+}
+body{
+  background-color: aliceblue;
+  margin: 0;
+  padding: 50px;
+}
+
+.pfpAvatar{
+  width: 100px;
+  border-radius: 50%;
+}
+
+button {
+  padding: 8px 15px;
+  border-radius: 7px;
+  cursor: pointer;
+  border: none;
+  margin: 5px;
+  font-weight: bold;
+}
+
+button:hover {
+  padding: 8px 15px;
+  border-radius: 7px;
+  cursor: pointer;
+  border: none;
+  margin: 5px;
+  font-weight: bold;
+  background-color: rgb(127, 127, 127);
+}
+
+.hobbies{
+  padding: 5px;
+  
+}
+.hobbies li{
+  list-style-type: none;
+  background-color: gainsboro;
+  padding: 5px;
+  font-weight: bold;
+  border-radius: 7px;
+  
+}
+
+#likeBtn{
+  font-weight: bold;
+}
+ 
